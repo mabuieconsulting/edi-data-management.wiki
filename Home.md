@@ -9,14 +9,14 @@ This page will take the Project and Provide Context to the Code Samples that wer
 ## 2. Building Additional Structure Within the Model
    ### 1. Establishing a Profile for each Domain
    ### 2. Detailing the Profiles
-       > Domain: Partners
-       > Domain: Interchage
-       > Domain: Integration
-       > Domain: Transaction
-       > Domain: Transformations
-       > Domain: Requirements
-       > Domain: Documentation
-       > Utilizing The Completed Model
+       Domain: Partners
+       Domain: Interchage
+       Domain: Integration
+       Domain: Transaction
+       Domain: Transformations
+       Domain: Requirements
+       Domain: Documentation
+       Utilizing The Completed Model
    ### 3. Normalizing Data Across The Model
 ## 3. Using EDI MDM Model for Data Base Design
   ### Determining Database Type by Use Case
