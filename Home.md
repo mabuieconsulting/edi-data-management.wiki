@@ -9,7 +9,7 @@ This page will take the Project and Provide Context to the Code Samples that wer
 ## 2. Building Additional Structure Within the Model
    ### 1. Establishing a Profile for each Domain
    ### 2. Detailing the Profiles
-        1. Domain: Partners
+       #### 1. Domain: Partners
         2. Domain: Interchage
         3. Domain: Integration
         4. Domain: Transaction
