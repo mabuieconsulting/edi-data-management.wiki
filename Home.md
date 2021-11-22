@@ -19,7 +19,7 @@ This page will take the Project and Provide Context to the Code Samples that wer
         8. Utilizing The Completed Model
    ### 3. Normalizing Data Across The Model
 ## 3. Using EDI MDM Model for Data Base Design
-  ###  1. Determining Database Type by Use Case
+  ### Determining Database Type by Use Case
         1. Relational Databases (Tables)
             1. Table Creating and Grouping Like Tables
             2. Adding Columns Using Individual Data Points
