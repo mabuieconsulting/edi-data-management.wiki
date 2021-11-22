@@ -15,8 +15,8 @@ This page will take the Project and Provide Context to the Code Samples that wer
        Domain: Transaction
        Domain: Transformations
        Domain: Requirements
-       Domain: Documentation
-       Utilizing The Completed Model
+       Domain: Documentation  
+  ### 3. Utilizing The Completed Model
    ### 3. Normalizing Data Across The Model
 ## 3. Using EDI MDM Model for Data Base Design
   ### Determining Database Type by Use Case
